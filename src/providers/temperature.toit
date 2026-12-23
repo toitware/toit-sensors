@@ -14,5 +14,5 @@ class TemperatureHandler-v1 extends Handler_:
 
   handle index/int arguments/any --gid/int --client/int -> any:
     if index == api.READ-INDEX-v1:
-      return (sensor_ as TemperatureSensor-v1).temperature-read
+      return (open-sensor_ as TemperatureSensor-v1).temperature-read
     unreachable

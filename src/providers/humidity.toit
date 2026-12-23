@@ -14,5 +14,5 @@ class HumidityHandler-v1 extends Handler_:
 
   handle index/int arguments/any --gid/int --client/int -> any:
     if index == api.READ-INDEX-v1:
-      return (sensor_ as HumiditySensor-v1).humidity-read
+      return (open-sensor_ as HumiditySensor-v1).humidity-read
     unreachable
