@@ -49,5 +49,5 @@ install:
       --open=:: TemperatureSensor  // Create a new instance.
       --close=:: it.close
       --handlers=[providers.TemperatureHandler-v1]
-  handler.install
+  provider.install
 ```
